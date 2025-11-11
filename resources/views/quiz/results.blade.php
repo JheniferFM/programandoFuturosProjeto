@@ -8,25 +8,29 @@
     <!-- Fontes Google -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@400;600&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
     
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <!-- Font Awesome -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+        <!-- Assets globais (Vite) -->
+        @vite(['resources/css/app.css', 'resources/js/app.js'])
     
     <!-- Particles.js -->
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
 
     <style>
         /* ------------------ Variáveis CSS ------------------ */
         :root {
-            --primary-blue: #00bcd4;
-            --secondary-orange: #ff8c00;
-            --background-dark-blue: #1a1a2e;
-            --card-background: #16213e;
-            --text-color: #e0e0e0;
-            --heading-color: #f0f0f0;
-            --accent-blue: #0f3460;
-            --border-blue: #00796b;
-            --hover-light-blue: #00e5ff;
-            --hover-light-orange: #ffa500;
+            /* Paleta: Verde neon e preto */
+            --primary-blue: #39FF14; /* Neon Green */
+            --secondary-orange: #00FF66; /* Neon Mint */
+            --background-dark-blue: #000000; /* Black */
+            --card-background: #0A0A0A; /* Near Black */
+            --text-color: #E5E7EB; /* Gray 200 */
+            --heading-color: #FFFFFF;
+            --accent-blue: #72FF33; /* Lime Neon */
+            --border-blue: #1A1A1A; /* Dark Gray */
+            --hover-light-blue: #72FF33; /* Lighter Neon */
+            --hover-light-orange: #A6FF00; /* Bright Lime */
 
             --font-primary: 'Montserrat', sans-serif;
             --font-display: 'Orbitron', sans-serif;
@@ -57,7 +61,7 @@
         .logo-wrapper { display:flex; align-items:center; }
         .site-logo { height:50px; margin-right:10px; }
         .logo-text .main-logo { font-family: var(--font-display); font-size:1.8rem; color: var(--heading-color); }
-        .logo-text .highlight-logo { font-family: var(--font-display); font-size:1.8rem; color: var(--secondary-orange); }
+        .logo-text .highlight-logo { font-family: var(--font-display); font-size:1.8rem; color: var(--primary-blue); }
         .tech-nav ul { list-style:none; display:flex; gap:1.5rem; }
         .tech-nav ul li a {
             color: var(--text-color);
@@ -82,7 +86,7 @@
         /* ------------------ Botões ------------------ */
         .tech-button {
             display:inline-block;
-            background-color: var(--secondary-orange);
+            background-color: var(--primary-blue);
             color: var(--background-dark-blue);
             padding:0.9rem 2.2rem;
             border-radius:30px;
@@ -90,17 +94,17 @@
             font-weight:700;
             font-size:1.1rem;
             transition:all 0.3s ease;
-            border:2px solid var(--secondary-orange);
-            box-shadow: 0 5px 15px rgba(255,140,0,0.3);
+            border:2px solid var(--primary-blue);
+            box-shadow: 0 5px 15px rgba(57,255,20,0.3);
         }
-        .tech-button:hover { background-color: var(--hover-light-orange); border-color: var(--hover-light-orange); transform: translateY(-3px); }
+        .tech-button:hover { background-color: var(--hover-light-blue); border-color: var(--hover-light-blue); transform: translateY(-3px); }
         .tech-button.pulse { animation: pulse 2s infinite; }
-        @keyframes pulse { 0%{transform:scale(1);box-shadow:0 0 0 0 rgba(255,140,0,0.7);} 70%{transform:scale(1.05);box-shadow:0 0 0 20px rgba(255,140,0,0);} 100%{transform:scale(1);box-shadow:0 0 0 0 rgba(255,140,0,0);} }
+        @keyframes pulse { 0%{transform:scale(1);box-shadow:0 0 0 0 rgba(57,255,20,0.7);} 70%{transform:scale(1.05);box-shadow:0 0 0 20px rgba(57,255,20,0);} 100%{transform:scale(1);box-shadow:0 0 0 0 rgba(57,255,20,0);} }
 
         /* ------------------ Seções ------------------ */
         section { padding:6rem 2rem; max-width:1200px; margin:auto; }
         .section-title { font-family: var(--font-display); font-size:2.8rem; color:var(--heading-color); text-align:center; margin-bottom:1.5rem; position:relative; padding-bottom:10px; }
-        .section-title::after { content:''; position:absolute; left:50%; bottom:0; transform:translateX(-50%); width:80px; height:4px; background-color: var(--secondary-orange); border-radius:2px; }
+        .section-title::after { content:''; position:absolute; left:50%; bottom:0; transform:translateX(-50%); width:80px; height:4px; background-color: var(--primary-blue); border-radius:2px; }
         .section-subtitle { font-size:1.2rem; color:var(--text-color); text-align:center; margin-bottom:3rem; opacity:0.9; }
 
         /* ------------------ Página de Resultados ------------------ */
@@ -121,7 +125,7 @@
             font-size: 3.2rem;
             color: var(--heading-color);
             margin-bottom: 1.5rem;
-            text-shadow: 0 0 20px rgba(0,188,212,0.5);
+            text-shadow: 0 0 20px rgba(57,255,20,0.5);
         }
         
         .quiz-results-header p {
@@ -304,10 +308,10 @@
         }
         
         .back-button:hover {
-            background: var(--secondary-orange);
-            color: var(--background-dark);
+            background: var(--primary-blue);
+            color: var(--background-dark-blue);
             transform: translateX(-3px);
-            box-shadow: 0 5px 15px rgba(255, 140, 0, 0.3);
+            box-shadow: 0 5px 15px rgba(57, 255, 20, 0.3);
         }
         
         .back-button i {
@@ -557,14 +561,14 @@
         particlesJS('particles-js', {
             particles: {
                 number: { value: 80, density: { enable: true, value_area: 800 } },
-                color: { value: '#00bcd4' },
+                color: { value: '#39FF14' },
                 shape: { type: 'circle' },
                 opacity: { value: 0.5, random: false },
                 size: { value: 3, random: true },
                 line_linked: {
                     enable: true,
                     distance: 150,
-                    color: '#00bcd4',
+                    color: '#39FF14',
                     opacity: 0.4,
                     width: 1
                 },
@@ -579,11 +583,15 @@
                 }
             },
             interactivity: {
-                detect_on: 'canvas',
+                detect_on: 'window',
                 events: {
                     onhover: { enable: true, mode: 'repulse' },
                     onclick: { enable: true, mode: 'push' },
                     resize: true
+                },
+                modes: {
+                    repulse: { distance: 180, duration: 0.4 },
+                    push: { particles_nb: 4 }
                 }
             },
             retina_detect: true

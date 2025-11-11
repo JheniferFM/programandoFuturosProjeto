@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', function() {
             "value": 80
         },
         "color": {
-            "value": "#ff6f61"
+            "value": "#39FF14"
         },
         "shape": {
             "type": "circle"
@@ -23,7 +23,7 @@ document.addEventListener('DOMContentLoaded', function() {
         "line_linked": {
             "enable": true,
             "distance": 150,
-            "color": "#ff6f61",
+            "color": "#39FF14",
             "opacity": 0.4,
             "width": 1
         },
@@ -33,11 +33,15 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     },
     "interactivity": {
+        "detect_on": "window",
         "events": {
             "onhover": {
                 "enable": true,
                 "mode": "repulse"
             }
+        },
+        "modes": {
+            "repulse": { "distance": 180, "duration": 0.4 }
         }
     }
 });

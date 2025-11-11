@@ -5,14 +5,14 @@
     {{-- Mantivemos seu CSS diretamente aqui para facilitar --}}
     <style>
         :root {
-            --background-dark-blue: #1a1a2e;
-            --card-background: #16213e;
-            --border-blue: #00796b;
-            --primary-blue: #00bcd4;
-            --secondary-orange: #ff8c00;
-            --hover-light-orange: #ffa500;
-            --text-color: #e0e0e0;
-            --heading-color: #f0f0f0;
+            --background-dark-blue: #000000; /* preto */
+            --card-background: #0A0A0A; /* preto quase */
+            --border-blue: #1A1A1A; /* borda cinza escuro */
+            --primary-blue: #4CAF50; /* verde principal discreto */
+            --secondary-orange: #4CAF50; /* verde secundário (não neon) */
+            --hover-light-orange: #1B5E20; /* verde escuro para hovers */
+            --text-color: #E5E7EB;
+            --heading-color: #FFFFFF;
             --font-primary: 'Montserrat', sans-serif;
             --font-display: 'Orbitron', sans-serif;
         }
@@ -200,12 +200,12 @@
         .topic-item:hover {
             border-color: var(--primary-blue);
             transform: translateX(10px);
-            box-shadow: 0 8px 25px rgba(0,188,212,0.3);
+            box-shadow: 0 8px 25px rgba(76,175,80,0.25);
         }
 
         .topic-item.active {
             border-color: var(--secondary-orange);
-            background-color: rgba(255, 140, 0, 0.1);
+            background-color: rgba(76, 175, 80, 0.12);
         }
 
         .topic-item.completed {
@@ -344,7 +344,7 @@
         }
 
         .resource-item {
-            background-color: rgba(0, 188, 212, 0.1);
+            background-color: rgba(76, 175, 80, 0.12);
             border: 1px solid var(--primary-blue);
             border-radius: 8px;
             padding: 1rem;
@@ -353,7 +353,7 @@
         }
 
         .resource-item:hover {
-            background-color: rgba(0, 188, 212, 0.2);
+            background-color: rgba(76, 175, 80, 0.2);
             transform: translateY(-2px);
         }
 
@@ -383,7 +383,7 @@
 
         .start-topic-btn:hover {
             transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(0,188,212,0.4);
+            box-shadow: 0 8px 25px rgba(76,175,80,0.30);
         }
 
         /* Modal de Exercícios */
@@ -439,7 +439,7 @@
 
         .option-btn {
             padding: 1rem;
-            background-color: rgba(0, 188, 212, 0.1);
+            background-color: rgba(76, 175, 80, 0.12);
             border: 2px solid var(--primary-blue);
             border-radius: 10px;
             color: var(--text-color);
@@ -449,13 +449,13 @@
         }
 
         .option-btn:hover {
-            background-color: rgba(0, 188, 212, 0.2);
+            background-color: rgba(76, 175, 80, 0.2);
             transform: translateX(5px);
         }
 
         .option-btn.selected {
-            background-color: rgba(255, 140, 0, 0.2);
-            border-color: var(--secondary-orange);
+            background-color: rgba(76, 175, 80, 0.2);
+            border-color: #4CAF50;
         }
 
         .option-btn.correct {
@@ -500,7 +500,7 @@
 
         .btn-primary:hover {
             transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(0,188,212,0.4);
+            box-shadow: 0 5px 15px rgba(76,175,80,0.30);
         }
 
         .exercise-feedback {
@@ -545,7 +545,7 @@
         }
 
         .celebration-content {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #0D2E0D 0%, #2E7D32 100%);
             padding: 2rem;
             border-radius: 25px;
             text-align: center;
@@ -556,7 +556,7 @@
             transform: scale(0.5);
             transition: transform 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
             box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
-            border: 3px solid rgba(255, 215, 0, 0.3);
+            border: 3px solid rgba(76,175,80,0.30);
         }
 
         .celebration-overlay.show .celebration-content {

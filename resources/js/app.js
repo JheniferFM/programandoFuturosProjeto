@@ -1,0 +1,1 @@
+// Entrypoint JS para Vite. Adicione imports e scripts aqui conforme necessário.

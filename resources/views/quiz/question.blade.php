@@ -100,7 +100,7 @@
         margin: 0 auto;
         padding: 30px;
         font-family: var(--font-family);
-        background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+        background: linear-gradient(135deg, var(--card-background) 0%, var(--background-dark-blue) 100%);
         border-radius: 20px;
         box-shadow: 0 20px 40px rgba(26, 26, 46, 0.1);
         position: relative;
@@ -116,21 +116,21 @@
         display: inline-flex;
         align-items: center;
         gap: 0.5rem;
-        color: #1a1a2e;
+        color: var(--text-color);
         text-decoration: none;
         font-size: 0.9rem;
         font-weight: 600;
         padding: 8px 16px;
         border-radius: 20px;
-        background: rgba(26, 26, 46, 0.1);
+        background: rgba(99, 102, 241, 0.1);
         transition: all 0.3s ease;
-        border: 1px solid rgba(26, 26, 46, 0.2);
+        border: 1px solid var(--border-blue);
     }
     
     .back-button:hover {
-        background: rgba(26, 26, 46, 0.15);
+        background: rgba(99, 102, 241, 0.15);
         transform: translateX(-2px);
-        color: #ff6f61;
+        color: var(--secondary-orange);
     }
     
     .back-button i {
@@ -151,13 +151,13 @@
     }
     
     .points-badge, .level-badge {
-        background: linear-gradient(135deg, #ff6f61 0%, #e55b4d 100%);
+        background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-orange) 100%);
         color: white;
         padding: 12px 20px;
         border-radius: 25px;
         font-weight: 700;
         font-size: 16px;
-        box-shadow: 0 4px 15px rgba(255, 111, 97, 0.3);
+        box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
         display: flex;
         align-items: center;
         gap: 8px;
@@ -167,7 +167,7 @@
     
     .points-badge:hover, .level-badge:hover {
         transform: translateY(-2px);
-        box-shadow: 0 6px 20px rgba(255, 111, 97, 0.4);
+        box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4);
     }
     
     .points-badge i, .level-badge i {
@@ -194,7 +194,7 @@
         left: 0;
         right: 0;
         height: 4px;
-        background: linear-gradient(90deg, #ff6f61, #1a1a2e, #ff6f61);
+        background: linear-gradient(90deg, var(--secondary-orange), var(--card-background), var(--secondary-orange));
         background-size: 200% 100%;
         animation: shimmer 3s infinite;
     }
@@ -210,7 +210,7 @@
     
     .progress {
         height: 12px;
-        background: rgba(26, 26, 46, 0.1);
+        background: rgba(99, 102, 241, 0.1);
         border-radius: 20px;
         overflow: hidden;
         position: relative;
@@ -218,7 +218,7 @@
     }
     
     .progress-bar {
-        background: linear-gradient(90deg, #ff6f61 0%, #e55b4d 50%, #ff6f61 100%);
+        background: linear-gradient(90deg, var(--primary-blue) 0%, var(--secondary-orange) 50%, var(--primary-blue) 100%);
         height: 100%;
         border-radius: 20px;
         transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
@@ -246,17 +246,17 @@
         display: flex;
         justify-content: space-between;
         margin-top: 15px;
-        color: #1a1a2e;
+        color: var(--text-color);
         font-size: 16px;
         font-weight: 600;
         padding: 15px;
-        background: linear-gradient(135deg, rgba(255, 111, 97, 0.1) 0%, rgba(26, 26, 46, 0.1) 100%);
+        background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(17, 24, 39, 0.1) 100%);
         border-radius: 15px;
-        border: 2px solid rgba(255, 111, 97, 0.2);
+        border: 2px solid var(--border-blue);
     }
     
     .quiz-question-card {
-        background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+        background: linear-gradient(135deg, var(--card-background) 0%, var(--background-dark-blue) 100%);
         border-radius: 20px;
         box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
         overflow: hidden;
@@ -271,7 +271,7 @@
         left: -50%;
         width: 200%;
         height: 200%;
-        background: radial-gradient(circle, rgba(255, 111, 97, 0.05) 0%, transparent 70%);
+        background: radial-gradient(circle, rgba(99, 102, 241, 0.05) 0%, transparent 70%);
         animation: pulse 4s ease-in-out infinite;
     }
     
@@ -288,14 +288,14 @@
     }
     
     .quiz-question-header h2 {
-        color: #1a1a2e;
+        color: var(--heading-color);
         font-size: 28px;
         font-weight: 700;
         margin-bottom: 15px;
     }
     
     .quiz-subtitle {
-        color: #1a1a2e;
+        color: var(--text-color);
         opacity: 0.8;
         font-size: 16px;
     }
@@ -322,10 +322,10 @@
         display: block;
         cursor: pointer;
         border-radius: 15px;
-        border: 3px solid rgba(26, 26, 46, 0.1);
+        border: 3px solid var(--border-blue);
         transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
         overflow: hidden;
-        background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+        background: linear-gradient(135deg, var(--card-background) 0%, var(--background-dark-blue) 100%);
         transform: translateY(0);
     }
     
@@ -336,14 +336,14 @@
         left: -100%;
         width: 100%;
         height: 100%;
-        background: linear-gradient(90deg, transparent, rgba(255, 111, 97, 0.1), transparent);
+        background: linear-gradient(90deg, transparent, rgba(99, 102, 241, 0.1), transparent);
         transition: left 0.5s;
     }
     
     .quiz-option label:hover {
-        border-color: #ff6f61;
+        border-color: var(--secondary-orange);
         transform: translateY(-8px) scale(1.02);
-        box-shadow: 0 15px 30px rgba(255, 111, 97, 0.2);
+        box-shadow: 0 15px 30px rgba(245, 158, 11, 0.2);
     }
     
     .quiz-option label:hover::before {
@@ -351,10 +351,10 @@
     }
     
     .quiz-option input[type="radio"]:checked + label {
-        border-color: #ff6f61;
-        background: linear-gradient(135deg, #fff5f4 0%, #ffe8e6 100%);
+        border-color: var(--secondary-orange);
+        background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-orange) 100%);
         transform: translateY(-5px) scale(1.05);
-        box-shadow: 0 20px 40px rgba(255, 111, 97, 0.3);
+        box-shadow: 0 20px 40px rgba(245, 158, 11, 0.3);
     }
     
     .quiz-option input[type="radio"]:checked + label .option-icon {
@@ -381,7 +381,7 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        background: linear-gradient(135deg, #ff6f61, #e55b4d);
+        background: linear-gradient(135deg, var(--primary-blue), var(--secondary-orange));
         border-radius: 50%;
         margin-right: 20px;
         color: white;
@@ -394,7 +394,7 @@
         flex: 1;
         font-size: 16px;
         font-weight: 600;
-        color: #1a1a2e;
+        color: var(--text-color);
     }
     
     .quiz-actions {
@@ -431,15 +431,15 @@
     }
     
     .btn-primary {
-        background: linear-gradient(135deg, #ff6f61 0%, #e55b4d 100%);
+        background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-orange) 100%);
         color: white;
-        box-shadow: 0 8px 20px rgba(255, 111, 97, 0.3);
+        box-shadow: 0 8px 20px rgba(99, 102, 241, 0.3);
     }
     
     .btn-primary:hover {
-        background: linear-gradient(135deg, #e55b4d 0%, #d14a3d 100%);
+        background: linear-gradient(135deg, var(--secondary-orange) 0%, var(--primary-blue) 100%);
         transform: translateY(-3px);
-        box-shadow: 0 12px 25px rgba(255, 111, 97, 0.4);
+        box-shadow: 0 12px 25px rgba(245, 158, 11, 0.4);
     }
     
     @media (min-width: 768px) {
@@ -451,8 +451,8 @@
     /* Efeitos de gamificação */
     .quiz-option.selected {
         transform: scale(1.05);
-        box-shadow: 0 8px 25px rgba(255, 111, 97, 0.4);
-        border: 3px solid #ff6f61;
+        box-shadow: 0 8px 25px rgba(99, 102, 241, 0.4);
+        border: 3px solid var(--secondary-orange);
     }
     
     .quiz-option.achievement-unlocked {
@@ -461,7 +461,7 @@
     
     @keyframes achievementPulse {
         0% { transform: scale(1.05); }
-        50% { transform: scale(1.15); box-shadow: 0 12px 30px rgba(255, 111, 97, 0.6); }
+        50% { transform: scale(1.15); box-shadow: 0 12px 30px rgba(245, 158, 11, 0.6); }
         100% { transform: scale(1.05); }
     }
     

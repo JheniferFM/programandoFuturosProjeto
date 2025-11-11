@@ -1,0 +1,67 @@
+/* Nova Identidade Visual — Paleta Global */
+:root {
+  /* Primárias — Verde neon e preto */
+  --brand-primary: #39FF14; /* Neon Green */
+  --brand-secondary: #00FF66; /* Neon Mint */
+  --brand-accent: #72FF33; /* Lime Neon */
+
+  /* Superfícies e texto */
+  --brand-bg: #000000; /* Black */
+  --brand-surface: #0A0A0A; /* Near Black */
+  --brand-border: #1A1A1A; /* Dark Gray */
+  --brand-text: #E5E7EB; /* Gray 200 */
+  --brand-heading: #FFFFFF;
+
+  /* Estados/hover */
+  --brand-primary-hover: #72FF33; /* Lighter Neon */
+  --brand-accent-hover: #A6FF00; /* Bright Lime */
+}
+
+/* Base */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background-color: var(--brand-bg);
+  color: var(--brand-text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 { color: var(--brand-heading); margin: 0 0 .5rem; }
+a { color: var(--brand-primary); text-decoration: none; }
+a:hover { color: var(--brand-primary-hover); }
+
+/* Containers */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
+.card {
+  background-color: var(--brand-surface);
+  border: 1px solid var(--brand-border);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+/* Navegação */
+.nav { display: flex; gap: 1rem; align-items: center; }
+.nav a { padding: .5rem 0; position: relative; color: var(--brand-text); }
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 0; bottom: 0; height: 3px; width: 0;
+  background-color: var(--brand-primary);
+  transition: width .25s ease;
+}
+.nav a:hover::after, .nav a.active::after { width: 100%; }
+
+/* Botões */
+.btn { display: inline-block; font-weight: 600; border-radius: 999px; padding: .75rem 1.5rem; border: 2px solid transparent; transition: all .2s ease; }
+.btn-primary { background: var(--brand-primary); color: var(--brand-bg); border-color: var(--brand-primary); }
+.btn-primary:hover { background: var(--brand-primary-hover); border-color: var(--brand-primary-hover); transform: translateY(-2px); }
+.btn-secondary { background: var(--brand-accent); color: var(--brand-bg); border-color: var(--brand-accent); }
+.btn-secondary:hover { background: var(--brand-accent-hover); border-color: var(--brand-accent-hover); transform: translateY(-2px); }
+
+/* Utilitários */
+.bg-surface { background-color: var(--brand-surface); }
+.border { border: 1px solid var(--brand-border); }
+.text-muted { color: #CBD5E1; }

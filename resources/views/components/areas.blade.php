@@ -22,8 +22,8 @@
         }
 
         .area-card {
-            background-color: #16213e; /* card-background */
-            border: 1px solid #00796b; /* border-blue */
+            background-color: #0A0A0A; /* card-background (near black) */
+            border: 1px solid #1A1A1A; /* dark border to match black */
             border-radius: 15px;
             padding: 2rem;
             display: flex;
@@ -35,15 +35,15 @@
 
         .area-card:hover {
             transform: translateY(-10px);
-            border-color: #00bcd4; /* primary-blue */
-            box-shadow: 0 12px 30px rgba(0,188,212,0.2);
+            border-color: #4CAF50; /* verde discreto */
+            box-shadow: 0 10px 24px rgba(76,175,80,0.22);
         }
 
         .area-icon {
             font-size: 3rem;
-            color: #00bcd4;
+            color: #4CAF50; /* verde discreto, não neon */
             margin-bottom: 1rem;
-            background-color: rgba(0,188,212,0.1);
+            background-color: rgba(76, 175, 80, 0.12);
             padding: 1rem;
             border-radius: 50%;
             display: flex;
@@ -51,7 +51,7 @@
             align-items: center;
             width: 80px;
             height: 80px;
-            border: 1px solid #00bcd4;
+            border: 1px solid #4CAF50;
         }
 
         .area-card h2 {
@@ -72,18 +72,18 @@
             opacity: 0.7;
             filter: grayscale(80%);
             position: relative;
-            border-color: #ff8c00; /* secondary-orange */
+            border-color: #4CAF50; /* verde discreto */
         }
 
         .area-card.coming-soon:hover {
             transform: none;
             box-shadow: 0 8px 25px rgba(0,0,0,0.3);
-            border-color: #ff8c00;
+            border-color: #4CAF50;
         }
 
         .area-soon-tag {
-            background-color: #ff8c00;
-            color: #1a1a2e;
+            background-color: #2E7D32; /* verde escuro discreto */
+            color: #ffffff;
             padding: 0.4rem 0.8rem;
             border-radius: 15px;
             font-size: 0.8rem;
@@ -95,22 +95,23 @@
         
         .trilha-button {
             display: inline-block;
-            background-color: #ff8c00; /* secondary-orange */
-            color: #1a1a2e; /* background-dark-blue */
+            background-color: #4CAF50; /* verde discreto */
+            color: #ffffff; /* texto branco para contraste */
             padding: 0.7rem 1.5rem;
             border-radius: 30px;
             text-decoration: none;
             font-weight: 700;
             font-size: 1rem;
             transition: all 0.3s ease;
-            border: 2px solid #ff8c00;
-            box-shadow: 0 5px 15px rgba(255,140,0,0.3);
+            border: 2px solid #4CAF50;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.25);
             margin-top: 1.5rem;
         }
         
         .trilha-button:hover {
-            background-color: #ffa500; /* hover-light-orange */
-            border-color: #ffa500;
+            background-color: #1B5E20; /* verde escuro não-neon */
+            border-color: #1B5E20;
+            color: #ffffff;
             transform: translateY(-3px);
         }
     </style>

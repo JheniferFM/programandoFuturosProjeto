@@ -100,25 +100,26 @@
 
 <style>
     :root {
-        --primary-blue: #00bcd4;
-        --secondary-orange: #ff8c00;
-        --background-dark-blue: #1a1a2e;
-        --card-background: #16213e;
-        --text-color: #e0e0e0;
-        --heading-color: #f0f0f0;
-        --accent-blue: #0f3460;
-        --border-blue: #00796b;
-        --hover-light-blue: #00e5ff;
-        --hover-light-orange: #ffa500;
-        --success-color: #4facfe;
-        --warning-color: #43e97b;
-        --danger-color: #fa709a;
-        --text-muted: #a0a0a0;
+        /* Nova paleta */
+        --primary-blue: #6366F1; /* Indigo 500 */
+        --secondary-orange: #F59E0B; /* Amber 500 */
+        --background-dark-blue: #0F172A; /* Slate 900 */
+        --card-background: #111827; /* Gray 900 */
+        --text-color: #E5E7EB; /* Gray 200 */
+        --heading-color: #FFFFFF;
+        --accent-blue: #22D3EE; /* Cyan 400 */
+        --border-blue: #334155; /* Slate 700 */
+        --hover-light-blue: #818CF8; /* Indigo 400 */
+        --hover-light-orange: #FBBF24; /* Amber 300 */
+        --success-color: #10B981; /* Emerald 500 */
+        --warning-color: #F59E0B; /* Amber 500 */
+        --danger-color: #EF4444; /* Red 500 */
+        --text-muted: #94A3B8; /* Slate 400 */
     }
 
     .quiz-hero {
         min-height: 100vh;
-        background: radial-gradient(circle at center, rgba(0,188,212,0.1) 0%, var(--background-dark-blue) 70%);
+        background: radial-gradient(circle at center, rgba(99,102,241,0.15) 0%, var(--background-dark-blue) 70%);
         position: relative;
         overflow: hidden;
     }
@@ -158,7 +159,7 @@
         font-weight: 800;
         margin-bottom: 1.5rem;
         color: var(--heading-color);
-        text-shadow: 0 0 20px rgba(0,188,212,0.5);
+        text-shadow: 0 0 20px rgba(99,102,241,0.5);
     }
     
     .quiz-intro p {
@@ -520,9 +521,9 @@
     }
     
     .alert-success {
-        background: rgba(76, 175, 80, 0.1);
-        color: #4CAF50;
-        border: 1px solid rgba(76, 175, 80, 0.3);
+        background: rgba(16, 185, 129, 0.1);
+        color: var(--success-color);
+        border: 1px solid rgba(16, 185, 129, 0.3);
     }
     
     @media (max-width: 768px) {

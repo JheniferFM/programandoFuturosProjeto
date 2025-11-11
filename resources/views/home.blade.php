@@ -12,22 +12,27 @@
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     
-    <!-- Particles.js -->
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<!-- Particles.js -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+    <!-- Assets globais (Vite) -->
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
 
     <style>
         /* ------------------ Variáveis CSS ------------------ */
         :root {
-            --primary-blue: #00bcd4;
-            --secondary-orange: #ff8c00;
-            --background-dark-blue: #1a1a2e;
-            --card-background: #16213e;
-            --text-color: #e0e0e0;
-            --heading-color: #f0f0f0;
-            --accent-blue: #0f3460;
-            --border-blue: #00796b;
-            --hover-light-blue: #00e5ff;
-            --hover-light-orange: #ffa500;
+            /* Paleta: Verde neon e preto */
+            --primary-blue: #39FF14; /* Neon Green */
+            --secondary-orange: #00FF66; /* Neon Mint */
+            --background-dark-blue: #000000; /* Black */
+            --card-background: #0A0A0A; /* Near Black */
+            --text-color: #E5E7EB; /* Gray 200 */
+            --heading-color: #FFFFFF;
+            --accent-blue: #72FF33; /* Lime Neon */
+            --border-blue: #1A1A1A; /* Dark Gray */
+            --hover-light-blue: #72FF33; /* Lighter Neon */
+            --hover-light-orange: #A6FF00; /* Bright Lime */
+            --hover-dark-green: #128012; /* Dark Green on hover */
 
             --font-primary: 'Montserrat', sans-serif;
             --font-display: 'Orbitron', sans-serif;
@@ -45,7 +50,7 @@
 
         /* ------------------ Cabeçalho ------------------ */
         .tech-header {
-            background: linear-gradient(90deg, var(--card-background) 0%, rgba(22,33,62,0.8) 100%);
+            background-color: #000000; /* Menu preto */
             padding: 1rem 2rem;
             display:flex;
             justify-content:space-between;
@@ -58,7 +63,7 @@
         .logo-wrapper { display:flex; align-items:center; }
         .site-logo { height:50px; margin-right:10px; }
         .logo-text .main-logo { font-family: var(--font-display); font-size:1.8rem; color: var(--heading-color); }
-        .logo-text .highlight-logo { font-family: var(--font-display); font-size:1.8rem; color: var(--secondary-orange); }
+        .logo-text .highlight-logo { font-family: var(--font-display); font-size:1.8rem; color: var(--primary-blue); }
         .tech-nav ul { list-style:none; display:flex; gap:1.5rem; }
         .tech-nav ul li a {
             color: var(--text-color);
@@ -89,7 +94,7 @@
         /* ------------------ Botões ------------------ */
         .tech-button {
             display:inline-block;
-            background-color: var(--secondary-orange);
+            background-color: var(--primary-blue);
             color: var(--background-dark-blue);
             padding:0.9rem 2.2rem;
             border-radius:30px;
@@ -97,12 +102,14 @@
             font-weight:700;
             font-size:1.1rem;
             transition:all 0.3s ease;
-            border:2px solid var(--secondary-orange);
-            box-shadow: 0 5px 15px rgba(255,140,0,0.3);
+            border:2px solid var(--primary-blue);
+            box-shadow: 0 5px 15px rgba(57,255,20,0.3);
         }
-        .tech-button:hover { background-color: var(--hover-light-orange); border-color: var(--hover-light-orange); transform: translateY(-3px); }
+        .tech-button:hover { background-color: var(--hover-dark-green); border-color: var(--hover-dark-green); transform: translateY(-3px); color:#fff; filter: drop-shadow(0 0 8px rgba(57,255,20,0.6)); }
         .tech-button.pulse { animation: pulse 2s infinite; }
-        @keyframes pulse { 0%{transform:scale(1);box-shadow:0 0 0 0 rgba(255,140,0,0.7);} 70%{transform:scale(1.05);box-shadow:0 0 0 20px rgba(255,140,0,0);} 100%{transform:scale(1);box-shadow:0 0 0 0 rgba(255,140,0,0);} }
+        .tech-button:active { background-color:#26cc10; border-color:#26cc10; transform: translateY(-1px); box-shadow: 0 0 0 3px rgba(255,255,255,0.15) inset; color:#000; }
+        .tech-button:focus-visible { outline: 3px solid #ffffff; outline-offset: 2px; }
+        @keyframes pulse { 0%{transform:scale(1);box-shadow:0 0 0 0 rgba(57,255,20,0.7);} 70%{transform:scale(1.05);box-shadow:0 0 0 20px rgba(57,255,20,0);} 100%{transform:scale(1);box-shadow:0 0 0 0 rgba(57,255,20,0);} }
 
         /* ------------------ Hero ------------------ */
         .hero-section {
@@ -111,9 +118,9 @@
             align-items:center;
             justify-content:center;
             text-align:center;
-            background: radial-gradient(circle at center, rgba(0,188,212,0.1) 0%, transparent 70%);
+            background: radial-gradient(circle at center, rgba(57,255,20,0.1) 0%, transparent 70%);
         }
-        .hero-title { font-family:var(--font-display); font-size:3.8rem; color:var(--heading-color); margin-bottom:1.5rem; line-height:1.2; text-shadow:0 0 20px rgba(0,188,212,0.5);}
+        .hero-title { font-family:var(--font-display); font-size:3.8rem; color:var(--heading-color); margin-bottom:1.5rem; line-height:1.2; text-shadow:0 0 20px rgba(57,255,20,0.5);}
         .hero-text { font-size:1.4rem; color:var(--text-color); margin-bottom:3rem; opacity:0.9; }
 
         /* ------------------ Áreas ------------------ */
@@ -270,20 +277,21 @@
     particlesJS("particles-js", {
         "particles": {
             "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
-            "color": { "value": "#00bcd4" },
+            "color": { "value": "#39FF14" },
             "shape": { "type": "circle" },
             "opacity": { "value": 0.5 },
             "size": { "value": 3 },
-            "line_linked": { "enable": true, "distance": 150, "color": "#00bcd4", "opacity": 0.4, "width": 1 },
+            "line_linked": { "enable": true, "distance": 150, "color": "#39FF14", "opacity": 0.4, "width": 1 },
             "move": { "enable": true, "speed": 4 }
         },
         "interactivity": {
+            "detect_on": "window",
             "events": {
-                "onhover": { "enable": true, "mode": "grab" },
+                "onhover": { "enable": true, "mode": "repulse" },
                 "onclick": { "enable": true, "mode": "push" }
             },
             "modes": {
-                "grab": { "distance": 140, "line_linked": { "opacity": 1 } },
+                "repulse": { "distance": 180, "duration": 0.4 },
                 "push": { "particles_nb": 4 }
             }
         },
@@ -293,17 +301,17 @@
 <style>
     /* ------------------ Sidebar de Ranking (Paleta da Plataforma) ------------------ */
     :root {
-        --primary-blue: #00bcd4;
-        --secondary-orange: #FF8E53;
-        --card-background: #16213e;
-        --heading-color: #f0f0f0;
-        --text-color: #e0e0e0;
-        --border-blue: rgba(0,188,212,0.4);
+        --primary-blue: #39FF14; /* Neon Green */
+        --secondary-orange: #00FF66; /* Neon Mint */
+        --card-background: #0A0A0A; /* Near Black */
+        --heading-color: #FFFFFF;
+        --text-color: #E5E7EB; /* Gray 200 */
+        --border-blue: #1A1A1A; /* Dark Gray */
     }
 
     .ranking-overlay {
         position: fixed; inset: 0;
-        background: radial-gradient(circle at 30% 10%, rgba(0,188,212,0.15), transparent 40%), rgba(0,0,0,0.55);
+        background: radial-gradient(circle at 30% 10%, rgba(57,255,20,0.15), transparent 40%), rgba(0,0,0,0.55);
         opacity: 0; visibility: hidden; transition: opacity 0.3s ease, visibility 0.3s ease; z-index: 999;
         backdrop-filter: blur(2px);
     }
@@ -332,7 +340,7 @@
     }
 
     .ranking-header { display:flex; align-items:center; gap:1rem; }
-    .ranking-emblem { width:72px; height:72px; border-radius:50%; display:grid; place-items:center; border:2px solid var(--primary-blue); background: radial-gradient(circle at 50% 40%, rgba(0,188,212,0.25), rgba(0,188,212,0.12)); box-shadow: 0 0 0 6px rgba(0,188,212,0.08); }
+    .ranking-emblem { width:72px; height:72px; border-radius:50%; display:grid; place-items:center; border:2px solid var(--primary-blue); background: radial-gradient(circle at 50% 40%, rgba(57,255,20,0.25), rgba(57,255,20,0.12)); box-shadow: 0 0 0 6px rgba(57,255,20,0.08); }
     .ranking-emblem i { font-size:2.4rem; color: var(--primary-blue); }
     .ranking-title { font-family: var(--font-display); color: var(--heading-color); font-size:1.6rem; letter-spacing: 0.5px; }
     .ranking-sub { font-size:0.95rem; opacity:0.85; }
